@@ -1,0 +1,4 @@
+opencv-python
+
+# External dependency (must be installed separately):
+# ffmpeg (https://ffmpeg.org/)

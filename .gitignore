@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+*.egg-info/
+dist/
+build/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated Source Code
+video.h
+image.h
+video.go
+image.go
+AsciiVideo.java
+AsciiImage.java
+video.rs
+image.rs
+
+# Compiled Binaries & Artifacts
+# C/C++
+*.o
+c_test
+
+# Go
+go_test
+
+# Java
+*.class
+
+# Rust
+*.rs.bk
+target/
+Cargo.lock
+rust_test
+
+# Other
+*.out
+*.exe
+
+# Test files
+image.webp
+video.webm
